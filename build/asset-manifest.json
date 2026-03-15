@@ -1,0 +1,29 @@
+{
+  "files": {
+    "main.css": "/digitransformindia/static/css/main.07fb43cb.css",
+    "main.js": "/digitransformindia/static/js/main.7e20e32d.js",
+    "static/css/319.64c84f6c.chunk.css": "/digitransformindia/static/css/319.64c84f6c.chunk.css",
+    "static/js/319.da090a99.chunk.js": "/digitransformindia/static/js/319.da090a99.chunk.js",
+    "static/css/140.97200c36.chunk.css": "/digitransformindia/static/css/140.97200c36.chunk.css",
+    "static/js/140.84cc323b.chunk.js": "/digitransformindia/static/js/140.84cc323b.chunk.js",
+    "static/css/435.76902856.chunk.css": "/digitransformindia/static/css/435.76902856.chunk.css",
+    "static/js/435.f094e1a3.chunk.js": "/digitransformindia/static/js/435.f094e1a3.chunk.js",
+    "static/css/891.6555840b.chunk.css": "/digitransformindia/static/css/891.6555840b.chunk.css",
+    "static/js/891.28201b6f.chunk.js": "/digitransformindia/static/js/891.28201b6f.chunk.js",
+    "index.html": "/digitransformindia/index.html",
+    "main.07fb43cb.css.map": "/digitransformindia/static/css/main.07fb43cb.css.map",
+    "main.7e20e32d.js.map": "/digitransformindia/static/js/main.7e20e32d.js.map",
+    "319.64c84f6c.chunk.css.map": "/digitransformindia/static/css/319.64c84f6c.chunk.css.map",
+    "319.da090a99.chunk.js.map": "/digitransformindia/static/js/319.da090a99.chunk.js.map",
+    "140.97200c36.chunk.css.map": "/digitransformindia/static/css/140.97200c36.chunk.css.map",
+    "140.84cc323b.chunk.js.map": "/digitransformindia/static/js/140.84cc323b.chunk.js.map",
+    "435.76902856.chunk.css.map": "/digitransformindia/static/css/435.76902856.chunk.css.map",
+    "435.f094e1a3.chunk.js.map": "/digitransformindia/static/js/435.f094e1a3.chunk.js.map",
+    "891.6555840b.chunk.css.map": "/digitransformindia/static/css/891.6555840b.chunk.css.map",
+    "891.28201b6f.chunk.js.map": "/digitransformindia/static/js/891.28201b6f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.07fb43cb.css",
+    "static/js/main.7e20e32d.js"
+  ]
+}

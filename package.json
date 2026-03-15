@@ -2,6 +2,7 @@
   "name": "digitransform-india",
   "version": "1.0.0",
   "private": true,
+  "homepage": "https://your-username.github.io/digitransformindia",
   "dependencies": {
     "@emailjs/browser": "^4.3.3",
     "framer-motion": "^11.0.8",
