@@ -9,6 +9,7 @@ const Home    = lazy(() => import('./pages/Home'));
 const Work    = lazy(() => import('./pages/Work'));
 const Contact = lazy(() => import('./pages/Contact'));
 const NotFound = lazy(() => import('./pages/NotFound'));
+const REPO_NAME = 'digitransformindia';
 
 // Full-screen spinner shown while chunks load
 const PageLoader = () => (
